@@ -1,0 +1,46 @@
+num_subdomains,brand_in_subdomain,bitsquatting,typosquatting,is_shortener,homoglyph,is_file_sharing,is_suspicious_tld,label
+2,1,1,0,0,0,0,0,phishing
+2,1,1,0,0,0,0,0,phishing
+2,1,1,1,0,0,0,0,phishing
+2,1,0,1,0,0,0,0,phishing
+2,0,1,0,1,0,0,0,phishing
+0,0,0,0,0,0,0,0,phishing
+0,0,1,0,1,0,0,0,phishing
+0,0,1,0,0,0,0,0,phishing
+0,0,0,0,0,0,0,0,phishing
+0,0,0,0,0,0,0,0,phishing
+0,0,1,1,0,0,0,0,phishing
+0,0,0,1,0,0,0,0,phishing
+0,0,1,1,0,0,0,0,phishing
+0,0,1,1,0,0,0,0,phishing
+0,0,0,1,0,0,0,0,phishing
+0,0,1,0,1,0,0,0,phishing
+0,0,1,0,1,0,0,0,phishing
+0,0,1,0,1,0,0,0,phishing
+0,0,0,0,1,0,0,0,phishing
+0,0,1,0,1,0,0,0,phishing
+0,0,0,0,0,1,0,0,phishing
+0,0,1,0,0,0,0,0,phishing
+0,0,1,0,0,0,0,0,phishing
+0,0,0,0,0,0,0,0,phishing
+0,0,1,0,0,0,0,0,phishing
+1,0,1,0,0,0,1,0,phishing
+1,0,0,0,0,0,1,0,phishing
+1,0,1,0,0,0,1,0,phishing
+0,0,0,0,0,0,0,0,phishing
+0,0,1,0,0,0,0,0,phishing
+1,0,1,0,0,0,0,0,safe
+1,0,1,0,0,0,0,0,safe
+1,0,0,0,0,0,0,0,safe
+1,0,1,0,0,0,0,0,safe
+1,0,0,0,0,0,0,0,safe
+0,0,0,0,0,0,0,0,safe
+1,0,0,0,0,0,0,0,safe
+1,0,0,0,1,0,0,0,safe
+1,0,0,0,0,0,1,0,safe
+1,0,1,0,0,0,1,0,safe
+1,0,1,0,0,0,1,0,safe
+0,0,0,0,0,0,0,0,safe
+0,0,1,0,0,0,0,0,safe ──(bong㉿reychapoe)-[~/smartsec_extension]
+0,0,0,0,0,0,0,0,after: 43
+0,0,0,0,0,0,0,0,dtype: int64

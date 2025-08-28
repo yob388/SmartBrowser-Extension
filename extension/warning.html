@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Security Warning</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .warning-container {
+            text-align: center;
+            padding: 2rem;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        .warning-icon {
+            font-size: 64px;
+            color: #ff4444;
+            margin-bottom: 1rem;
+        }
+        .blocked-url {
+            word-break: break-all;
+            background: #f8f8f8;
+            padding: 1rem;
+            border-radius: 4px;
+            margin: 1rem 0;
+        }
+        .action-buttons {
+            margin-top: 2rem;
+        }
+        .action-buttons button {
+            margin: 0 0.5rem;
+            padding: 0.5rem 1rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="warning-container">
+        <div class="warning-icon">⚠️</div>
+        <h1>Security Warning</h1>
+        <p>The website you're trying to visit has been identified as potentially dangerous:</p>
+        <div class="blocked-url" id="blocked-url"></div>
+        <p>This site may be attempting to:</p>
+        <ul style="text-align: left;">
+            <li>Steal your personal information</li>
+            <li>Install malware on your device</li>
+            <li>Conduct phishing attacks</li>
+        </ul>
+        <div class="action-buttons">
+            <button onclick="goBack()" class="safe">Go Back</button>
+            <button onclick="proceed()" class="danger">Proceed Anyway</button>
+        </div>
+    </div>
+    <script>
+        // Get blocked URL from query parameter
+        const urlParams = new URLSearchParams(window.location.search);
+        const blockedUrl = urlParams.get('blocked');
+        document.getElementById('blocked-url').textContent = blockedUrl;
+
+        function goBack() {
+            window.history.back();
+        }
+
+        function proceed() {
+            if (confirm('Are you sure you want to proceed? This site has been identified as potentially dangerous.')) {
+                window.location.href = blockedUrl;
+            }
+        }
+    </script>
+</body>
+</html> 

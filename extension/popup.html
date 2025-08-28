@@ -2,42 +2,69 @@
 <html>
 
 <head>
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.1.1/jquery.min.js"></script>
-    <script src="popup.js" type="text/javascript"></script>
+    <meta charset="UTF-8">
+    <title>SmartSec - URL Safety Checker</title>
     <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <script src="jquery.min.js"></script>
+    <script src="popup.js" type="text/javascript"></script>
 </head>
 
 <body>
 
     <div class="container">
 
-        <div class="title">
-            <img src="icon.png" alt="Sahi Hai Logo" height=30px width=30px> <strong>Sahi Hai</strong>
+        <div class="header">
+            <div class="logo-container">
+                <img src="icon.png" alt="SmartSec Logo" class="logo">
+                <h1>Cyb3rShi3ld_Malicious-Detector</h1>
+            </div>
+            <div class="version">v1.2</div>
         </div>
 
-        <div class="wrapper">
-
-            <div class="info">
-                <center>Know which site is <br>safe or phishy</center>
+        <div class="content">
+            <div class="url-section">
+                <div class="url-label">Current URL</div>
+                <div id="site" class="url-display"></div>
             </div>
 
-            <div class="p1">
-                <center>The URL being tested is <BR>
-                    <div id="site"></div>
-                </center>
-
-                <div class="check" align=center>
-
-                    <button class="button"><span>Safe or Not?</span></button>
-
-                    <div id="div1"></div>
-
-                    <div id="div2"></div>
-
+            <div class="result-section">
+                <div class="status-indicator">
+                    <div id="status-icon" class="status-icon"></div>
+                    <div id="status-text" class="status-text">Click to check safety</div>
+                </div>
+                
+                <div class="confidence-meter hidden" id="confidence-section">
+                    <div class="confidence-header">
+                        <span>Confidence Level</span>
+                        <span id="confidence-text">0%</span>
+                    </div>
+                    <div class="meter">
+                        <div id="confidence-bar" class="meter-bar"></div>
+                    </div>
                 </div>
 
+                <div id="warning-text" class="warning-text hidden"></div>
             </div>
 
+            <button id="check-button" class="primary-button">
+                <span class="button-icon">🔍</span>
+                <span>Check Safety</span>
+            </button>
+
+            <div class="feedback-section hidden" id="feedback-section">
+                <p>Was this result helpful?</p>
+                <div class="feedback-buttons">
+                    <button class="feedback-button" data-value="yes">
+                        <span class="feedback-icon">👍</span>
+                        Yes
+                    </button>
+                    <button class="feedback-button" data-value="no">
+                        <span class="feedback-icon">👎</span>
+                        No
+                    </button>
+                </div>
+            </div>
         </div>
 
     </div>

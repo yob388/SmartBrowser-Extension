@@ -1,0 +1,78 @@
+url,label
+http://google.com.evilsite.com,phishing
+http://paypal.com.badguy.com,phishing
+http://apple.com.loginverify.com,phishing
+http://amazon.com.accountupdate.com,phishing
+http://facebook.com.security-alert.com,phishing
+http://googIe.com,phishing
+http://micros0ft.com,phishing
+http://faceb00k.com,phishing
+http://paypaI.com,phishing
+http://app1e.com,phishing
+http://googlerecovery.com,phishing
+http://secure-facebook.com,phishing
+http://appleloginupdate.com,phishing
+http://paypal-verify.com,phishing
+http://amazonrecovery.net,phishing
+http://bit.ly/2xYzAbC,phishing
+http://tinyurl.com/y6a7b8c9,phishing
+http://goo.gl/abc123,phishing
+http://t.co/xyz789,phishing
+http://ow.ly/def456,phishing
+http://арпӏе.com,phishing
+http://xn--80ak6aa92e.com,phishing
+http://xn--pple-43d.com,phishing
+http://xn--microsft-93d.com,phishing
+http://xn--paypl-5ve.com,phishing
+https://drive.google.com/file/d/1A2B3C4D5E6F7G8H9I0J,phishing
+https://www.dropbox.com/s/abcd1234efgh5678/file.txt,phishing
+https://onedrive.live.com/view.aspx?resid=123456,phishing
+https://mega.nz/file/abcd1234,phishing
+https://we.tl/t-abcdefg,phishing
+https://www.google.com,safe
+https://www.apple.com,safe
+https://www.facebook.com,safe
+https://www.paypal.com,safe
+https://www.amazon.com,safe
+https://github.com,safe
+https://www.wikipedia.org,safe
+https://www.microsoft.com,safe
+https://www.dropbox.com,safe
+https://drive.google.com,safe
+https://onedrive.live.com,safe
+https://mega.nz,safe
+https://we.tl,safe ──(bong㉿reychapoe)-[~/SmartSec_Extension]
+└─$ python train/process_custom_phishing_dataset.py
+
+[Step 1] Cleaning and exploring: /home/bong/SmartSec_Extension/train/data/custom_phishing_dataset.csv
+Rows before deduplication: 43, after: 43
+
+Class balance:
+label
+phishing    30
+safe        13
+Name: count, dtype: int64
+Cleaned CSV saved to: /home/bong/SmartSec_Extension/train/data/custom_phishing_dataset_cleaned.csv
+
+[Step 2] Extracting features and saving to: /home/bong/SmartSec_Extension/train/custom_features_labels.csv
+Features saved to: /home/bong/SmartSec_Extension/train/custom_features_labels.csv
+
+[Step 3] Training and evaluating model. Model will be saved to: /home/bong/SmartSec_Extension/train/../models/custom_phishing_model.joblib
+
+Classification Report:
+              precision    recall  f1-score   support
+
+        safe       1.00      1.00      1.00         3
+    phishing       1.00      1.00      1.00         6
+
+    accuracy                           1.00         9
+   macro avg       1.00      1.00      1.00         9
+weighted avg       1.00      1.00      1.00         9
+
+Accuracy: 1.0000
+Cross-validation scores: [1. 1. 1. 1. 1.]
+Mean CV score: 1.0000
+Model saved to: /home/bong/SmartSec_Extension/train/../models/custom_phishing_model.joblib
+                                                                     
+┌──(bong㉿reychapoe)-[~/SmartSec_Extension]
+└─$ python3 backend/ml_service.py
